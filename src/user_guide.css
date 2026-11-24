@@ -1,0 +1,19 @@
+:root{--ink:#172b40;--muted:#53687b;--line:#dce5ea;--teal:#087f78}*{box-sizing:border-box}
+body{margin:0;background:#f5f7f8;color:var(--ink);font:15px/1.7 system-ui,sans-serif}
+header{padding:22px 30px;background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+header strong{font-size:15px}header a{margin-left:22px;font-size:13px}a{color:var(--teal);text-underline-offset:3px}
+.layout{display:grid;grid-template-columns:255px minmax(0,1fr);max-width:1320px;margin:auto;gap:35px;padding:28px}
+nav{position:sticky;top:105px;align-self:start;max-height:calc(100vh - 130px);overflow-y:auto;padding-right:12px}
+nav a{display:block;color:var(--muted);font-size:12px;padding:5px 0;text-decoration:none}
+article{min-width:0;background:white;border:1px solid var(--line);padding:25px 36px;border-radius:10px}
+h1{font-size:29px;line-height:1.2;letter-spacing:-.03em}h2{font-size:22px;letter-spacing:-.02em;line-height:1.3}
+h3{font-size:17px}p,li{color:var(--muted);text-align:justify;hyphens:auto}section{scroll-margin-top:130px;border-bottom:1px solid var(--line);padding:10px 0 22px}
+.searchbox{display:flex;gap:12px;align-items:center;margin-top:10px}input{font:inherit;padding:9px 12px;border:1px solid #aebfca;border-radius:5px;width:min(520px,70vw)}
+#search-count{font-size:12px;color:var(--muted)}button{font:inherit;background:white;border:1px solid #aebfca;border-radius:5px;padding:8px;cursor:pointer}
+pre{background:#f2f6f7;border:1px solid var(--line);border-radius:5px;padding:14px;overflow:auto;font-size:12px;line-height:1.6}
+code{font-family:ui-monospace,monospace;font-size:.88em}p code{background:#f1f5f6;padding:1px 4px}
+.table-wrap{overflow:auto}table{border-collapse:collapse;font-size:12px;width:100%}th,td{text-align:left;border-bottom:1px solid var(--line);padding:8px;vertical-align:top}th{background:#eff6f5;color:var(--teal)}
+img{width:100%;height:auto;border:1px solid var(--line)}mark{background:#ffedac;color:var(--ink)}[hidden]{display:none!important}
+:focus-visible{outline:3px solid #376aaa;outline-offset:3px}
+@media(max-width:800px){header{position:static;padding:16px}.layout{grid-template-columns:1fr;padding:12px;gap:10px}nav{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:5px 14px}nav a{font-size:11px}article{padding:16px}h1{font-size:24px}section{scroll-margin-top:20px}.searchbox{flex-wrap:wrap}}
+@media print{header,nav{display:none}.layout{display:block;padding:0}article{border:0}section[hidden]{display:block!important}}
