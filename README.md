@@ -41,8 +41,6 @@ Run the JavaScript regression tests from the repository root with Node.js 24. Th
 node --test tests/model.test.cjs
 ```
 
-Snapshots saved by v0.1.0 can be reopened. The standard and refined searches use 31 and 61 grid nodes per axis. When symmetric positions have the same likelihood, refitting an older snapshot can select a different, equally likely position.
-
 For a reproducible issue, include the release, browser version, selected TCP, photon budget, seed and trial number. A snapshot and the affected panel CSV let another reader compare the same fit. [Model](src/model.js) · [Numerical search](src/simulation.js)
 
 ## License
